@@ -27,19 +27,19 @@ The main script is called quentin.m Input/output format:
 
 
 
-inputFolder = 'AA_clipped';
+    inputFolder = 'AA_clipped';
 
-splitsTreeFolder = 'SplitsTree';
+    splitsTreeFolder = 'SplitsTree';
 
-distThr = 1100;
+    distThr = 1100;
 
-nIterSimul = 3000;
+    nIterSimul = 3000;
 
-nIterMCMC = 250;
+    nIterMCMC = 250;
 
-nInstMCMC = 4;
+    nInstMCMC = 4;
 
-[HostNetThr, sources, transNets,TransTrees] = quentin(inputFolder,splitsTreeFolder,[],distThr [],nIterSimul,nIterMCMC,nInstMCMC,[],[]);
+    [HostNetThr, sources, transNets,TransTrees] = quentin(inputFolder,splitsTreeFolder,[],distThr,   [],nIterSimul,nIterMCMC,nInstMCMC,[],[]);
 
 (see also quentin_run.m)
 
