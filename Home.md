@@ -17,7 +17,22 @@ The main script is called quentin.m Input/output format:
 * interHostCoeffs - range of values for the coefficient (\alpha)^{-1} for the estimation of likelihood of genetic distances. If interHostCoeffs = [], then the default value interHostCoeffs = [1 1.25 1.5] is used
 * rho - range of values for the coefficient \rho for prior probability of transmission tree estimation. If rho = [], then the default value rho = 1 is used
 
-Output:
+**Output:**
+* HostNetThr - graph obtained from the host network  by removal of arcs with weights exceeding the threshold. Weakly connected components of this graph are transmission clusters
+* sources - sources of outbreaks for all transmission clusters
+* transNets - transmission networks for all transmission clusters
+* transTrees - transmission trees for all transmission clusters 
 
+**Example:**
+
+inputFolder = 'AA_clipped';
+splitsTreeFolder = 'SplitsTree';
+distThr = 1100;
+nIterSimul = 3000;
+nIterMCMC = 250;
+nInstMCMC = 4;
+[HostNetThr, sources, transNets,TransTrees] = quentin(inputFolder,splitsTreeFolder,[],distThr [],nIterSimul,nIterMCMC,nInstMCMC,[],[]);
+
+(see also quentin_run.m)
 
 
