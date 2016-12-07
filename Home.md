@@ -6,7 +6,7 @@ The main script is called quentin.m Input/output format:
 
 **Input parameters:**
 
-* inputFolder is a folder with input files in fasta format
+* inputFolder is a folder with input files in fasta format. All sequenced should be aligned
 * splitsTreeFolder is a folder, where SplitsTree is located (could be downloaded at http://www.splitstree.org/)
 * distType - type of genetic distance used by the algorithm. Possible types: [] (default value), 'evol' (simulation-based distance described in the paper), 'consensus' (distance between consensuses), 'mindist' (minimal distance between populations). Default value: 'evol'
 * distThr - distance threshold for transmission clusters detection
